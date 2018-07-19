@@ -1,6 +1,6 @@
 # Welcome to the multimodal_vrl_camera_net wiki!
-All programs must have root access for usb access to work correctly.
-### If you are having issues detecting primesence camera, run `resetusb.sh`, unplug the camera, then plug it back in.
+### All programs must have root access for usb access to work correctly.
+#### If you are having issues detecting primesence camera, run `resetusb.sh`, unplug the camera, then plug it back in.
 
 `prime_seek.py` is for recording RGB|d|t data on one set of cameras.
 
