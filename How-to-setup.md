@@ -1,5 +1,6 @@
 # Run on machine or RPI
-1. Run install scripts in the shell folder.
+1. Run install scripts in the shells folder.
+1. Follow readme in shells/pyyolo folder to install pyyolo.
 2. Install `imutils` through pip.
 3. Mount intern account from VRL server as `/home/carlos/vrlserver`
 4. Download homography folder from intern server for corresponding camera set up (1, 2, or 3) or calculate new homography
