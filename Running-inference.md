@@ -12,7 +12,7 @@ To run the human detector on a frame, use `human_detector(rgb, depth, ir)` with 
 This detector was designed to be able to attempt improve detection over plain RGB detection under dark conditions by using depth and thermal.
 
 ## interaction_detector
-Being implemented in human_detector.py
+Being implemented in interaction_detector.py
 
 ## activity_detector
 CNN with temporal memory for activity recognition. Not yet implemented.
